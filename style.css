@@ -1,3 +1,14 @@
+/* MISC */
+.disclaimers {
+  color: #FF073A;
+  font-weight: bold;
+  text-decoration: underline;
+  
+}
+
+  
+}
+
 .gold-line {
   border: 1px solid #D9B36A;
   margin: 25px 0 20px 0;
@@ -166,18 +177,14 @@ body, html {
   color: #FFFFFF;
 }
 
-/* HOME BODY */
+/* BODY */
+
 .main-content {
   color: #FFFFFF;
   padding: 40px;
   text-align: center;
 }
 
-.main-content a {
-  color: #FF073A;
-  font-weight: bold;
-  text-decoration: underline;
-}
 
 /* CARDS GALLERY */
 
