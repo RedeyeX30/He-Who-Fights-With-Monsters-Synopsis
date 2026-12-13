@@ -4,10 +4,8 @@
   font-weight: bold;
   text-decoration: underline;
   
-}
+}  
 
-  
-}
 
 .gold-line {
   border: 1px solid #D9B36A;
@@ -59,6 +57,7 @@ body, html {
   position: relative;
 }
 
+
 .book2-top-image {
   background-image: url("book2-topimage.jpg");
   height: 50%;
@@ -67,6 +66,7 @@ body, html {
   background-size: cover;
   position: relative;
 }
+
 
 .book3-top-image {
   background-image: url("book3-topimage.jpg");
@@ -77,6 +77,7 @@ body, html {
   position: relative;
 }
 
+
 .book4-top-image {
   background-image: url("book4-topimage.jpg");
   height: 50%;
@@ -85,6 +86,7 @@ body, html {
   background-size: cover;
   position: relative;
 }
+
 
 .book5-top-image {
   background-image: url("book5-topimage.jpg");
@@ -95,6 +97,7 @@ body, html {
   position: relative;
 }
 
+
 .book6-top-image {
   background-image: url("book6-topimage.jpg");
   height: 50%;
@@ -103,6 +106,7 @@ body, html {
   background-size: cover;
   position: relative;
 }
+
 
 .book7-top-image {
   background-image: url("book7-topimage.jpg");
@@ -113,6 +117,7 @@ body, html {
   position: relative;
 }
 
+
 .book8-top-image {
   background-image: url("book8-topimage.jpg");
   height: 50%;
@@ -121,6 +126,7 @@ body, html {
   background-size: cover;
   position: relative;
 }
+
 
 .book9-top-image {
   background-image: url("book9-topimage.jpg");
@@ -131,6 +137,7 @@ body, html {
   position: relative;
 }
 
+
 .book10-top-image {
   background-image: url("book10-topimage.jpg");
   height: 50%;
@@ -140,6 +147,7 @@ body, html {
   position: relative;
 }
 
+
 .book11-top-image {
   background-image: url("book11-topimage.jpg");
   height: 50%;
@@ -148,6 +156,7 @@ body, html {
   background-size: cover;
   position: relative;
 }
+
 
 .book12-top-image {
   background-image: url("book12-topimage.jpg");
@@ -166,6 +175,7 @@ body, html {
   background-size: cover;
   position: relative;
 }
+
 
 /* Text on top of the image */
 .top-imageText {
@@ -203,20 +213,24 @@ body, html {
   background-color: #23233F;
 }
 
+
 .book-card img {
   width: 100%;
   height: auto;
   display: block;
 }
 
+
 .book-card a {
   text-decoration: none;
 }
+
 
 .book-info {
   padding: 15px;
   text-align: left;
 }
+
 
 .book-label {
   color: #D9B36A;
@@ -224,6 +238,7 @@ body, html {
   font-weight: bold;
   margin: 0;
 }
+
 
 .book-info h3 {
   color: #FFFFFF;
@@ -296,7 +311,6 @@ body, html {
   text-decoration: underline;
   font-weight: bold;
   
-  
 }
 
 /* CONTACT PAGE */
@@ -316,6 +330,5 @@ body, html {
 .contact-paragraph {
   text-decoration: underline;
   font-weight: bold;
-  
-  
+    
 }
