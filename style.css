@@ -315,30 +315,47 @@ body, html {
 
 /* CONTACT PAGE */
 
+.contact-page {
+  color: #FFFFFF;
+  padding: 0 16px;
+}
+
+.contact-contact-page h1 {
+  font-size: 30px;
+  margin: 20px 0;
+}
+
+.creator-card {
+   margin: 50px auto 55px;
+   max-width: 280px;
+   text-align: center;
+}
+
+
+.creator-card img {
+   aspect-ratio: 1;
+   display: block;
+   height: auto;
+   object-fit: cover;
+   width: 100%;
+}
+  
+.creator-card h2 {
+   font-size: 22px;
+   margin: 16px 0 0;
+}
+
+.contact-text {
+   margin: 0 auto;
+   max-width: 1100px;
+ }
+ 
 .contact-text p {
   color: #FFFFFF;
-  font-size: 16px;
-  line-height: 1.6;
-  margin: 0 0 15px 0;
-}
-
-.contact-text h1 {
-  color: #FFFFFF;
-  margin: 5px 0 5px 0;
-}
-
-.contact-paragraph {
-  text-decoration: underline;
-  font-weight: bold;
-  
+   font-size: 16px;
+   font-style: italic;
+   line-height: 1.6;
+   margin: 0 0 15px 0;
 }
 
 
-.contact-image {
-  background-image: url("book3-topimage.jpg");
-  height: 50%;
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
-  position: relative;
-} 
